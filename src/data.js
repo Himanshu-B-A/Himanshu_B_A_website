@@ -15,7 +15,7 @@ export const profile = {
   email: 'himubullapur@gmail.com',
   phone: '+91 81234 50965',
   github: 'https://github.com/Himanshu-B-A',
-  linkedin: 'https://linkedin.com/in/himanshu-ba',
+  linkedin: 'https://linkedin.com/in/himanshu-ba-6a4a35304',
   resume: asset('Himanshu_B_A_Resume.pdf'),
 }
 
@@ -35,7 +35,7 @@ export const journey = [
     place: 'Chitradurga',
     kind: 'education',
     color: '#7c5cff',
-    points: ['Foundations in programming, networks and databases', 'Built SJM Vidyapeta, a portal for 6 institutions'],
+    points: ['Graduated with a CGPA of 9.70', 'Foundations in programming, networks and databases', 'Built SJM Vidyapeta, a portal for 6 institutions'],
   },
   {
     year: '2023',
@@ -58,7 +58,7 @@ export const journey = [
     place: 'Bangalore',
     kind: 'education',
     color: '#4de1ff',
-    points: ['Blockchain, AI/ML and full-stack development', 'Internships at ISRO, Bluestock Fintech and RLogic alongside studies'],
+    points: ['CGPA 8.71', 'Blockchain, AI/ML and full-stack development', 'Internships at ISRO, Bluestock Fintech and RLogic alongside studies'],
   },
   {
     year: '2024',
@@ -84,8 +84,21 @@ export const journey = [
     color: '#ff4d9d',
     points: [
       'Real-time satellite telemetry dashboard: anomaly triage 5 → 3 min (−40%)',
-      'CNN anomaly detection: 91% accuracy, 8% higher than NASA’s benchmark, <2% false positives',
-      'Processed and visualised 500+ MB of telemetry per day with Python',
+      'Processed 500 MB+ of telemetry daily with Python and Pandas into mission health metrics',
+      'CNN anomaly detector: 91% accuracy, 8% above NASA’s benchmark',
+    ],
+  },
+  {
+    year: '2026',
+    when: 'Dec 2025 – Mar 2026',
+    title: 'Patent · AI Reading Support for Dyslexia',
+    org: 'Indian Patent Application',
+    place: 'No. 202641027447 A · Published',
+    kind: 'patent',
+    color: '#a3e635',
+    points: [
+      'Published Indian patent application, March 2026',
+      'Built an AI reading assistant with speech recognition and computer vision, piloted with 5–10 children',
     ],
   },
   {
@@ -102,9 +115,10 @@ export const journey = [
 
 export const skillGroups = [
   { name: 'Languages', color: '#4de1ff', items: ['Python', 'JavaScript', 'TypeScript', 'Solidity', 'SQL', 'HTML', 'CSS'] },
-  { name: 'Frameworks', color: '#7c5cff', items: ['React', 'Node.js', 'Express', 'Streamlit', 'REST APIs'] },
-  { name: 'AI / Data', color: '#ff4d9d', items: ['TensorFlow', 'Keras', 'Scikit-learn', 'Pandas', 'NumPy', 'OpenCV', 'Matplotlib', 'CNNs'] },
-  { name: 'DevOps', color: '#ffb547', items: ['Git', 'GitHub', 'Docker', 'Jenkins', 'Linux', 'Jira', 'CI/CD'] },
+  { name: 'Frameworks', color: '#7c5cff', items: ['React', 'Next.js', 'Node.js', 'Express', 'FastAPI', 'Tailwind CSS', 'Streamlit'] },
+  { name: 'Databases', color: '#60a5fa', items: ['PostgreSQL', 'MySQL', 'PostgREST', 'JWT'] },
+  { name: 'AI / Data', color: '#ff4d9d', items: ['TensorFlow', 'Keras', 'Scikit-learn', 'Pandas', 'NumPy', 'OpenCV', 'Matplotlib', 'CNNs', 'Speech Recognition'] },
+  { name: 'DevOps', color: '#ffb547', items: ['Git', 'GitHub', 'Docker', 'Jenkins', 'Linux', 'Cloudflare', 'CI/CD'] },
   { name: 'Blockchain', color: '#22d3a6', items: ['Web3.js', 'Hardhat', 'IPFS', 'Ethereum', 'Smart Contracts'] },
 ]
 
@@ -155,6 +169,21 @@ export const products = [
 ]
 
 export const projects = [
+  {
+    title: 'Dyslexia Reading Assistant',
+    category: 'AI / ML',
+    when: 'Dec 2025 – Feb 2026',
+    image: asset('projects/reading-assistant.jpg'),
+    summary: 'AI reading assistant for children with dyslexia, built on speech recognition and computer vision. Its patent application is published.',
+    points: [
+      'Piloted with 5–10 children',
+      'Word-by-word highlighting and pronunciation correction',
+      'Parent dashboard for progress tracking',
+      'Published Indian patent application No. 202641027447 A',
+    ],
+    tech: ['React', 'FastAPI', 'PostgreSQL', 'OpenCV', 'Whisper'],
+    color: '#facc15',
+  },
   {
     title: 'Trust in Transparency',
     category: 'Blockchain',

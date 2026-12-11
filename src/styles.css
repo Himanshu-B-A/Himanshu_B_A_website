@@ -985,11 +985,13 @@ html.is-entered .split {
   display: flex;
   gap: 8px;
   margin-top: 30px;
-  flex-wrap: wrap;
 }
+/* thumbnails share one row, shrinking a little when there are many projects */
 .reel__b {
-  width: 58px;
-  height: 38px;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 58px;
+  aspect-ratio: 58 / 38;
   border-radius: 9px;
   background-size: cover;
   background-position: center;
@@ -2306,8 +2308,7 @@ html.has-cursor * {
     margin-top: 18px;
   }
   .reel__b {
-    width: 44px;
-    height: 30px;
+    max-width: 44px;
   }
   .stage--voices {
     padding-top: calc(var(--nav-h) + 4vh);

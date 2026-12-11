@@ -310,7 +310,7 @@ function Journey() {
             exit={{ opacity: 0, x: side === 'left' ? 40 : -40 }}
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
           >
-            <Win file={`journey/${item.year}.log`} meta={item.kind === 'education' ? 'education' : 'experience'}>
+            <Win file={`journey/${item.year}.log`} meta={item.kind === 'work' ? 'experience' : item.kind}>
               <p className="milestone__commit mono">
                 <span className="g-hash">commit {commitHash(item)}</span>
                 {head && (

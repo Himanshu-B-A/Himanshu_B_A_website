@@ -6,7 +6,8 @@ export const TUNNEL = { start: -7, end: -36, count: 28, radius: 4.2 }
 export const MIND = [3.4, 0, -48]
 
 // commits sit on one track to the right of the text, so the camera can dolly straight along it
-export const journeyNode = (k) => [2.6 + Math.sin(k * 0.9) * 0.3, Math.sin(k * 1.3) * 0.45, -64 - k * 12]
+const J_STEP = 60 / Math.max(1, journey.length - 1)
+export const journeyNode = (k) => [2.6 + Math.sin(k * 0.9) * 0.3, Math.sin(k * 1.3) * 0.45, -64 - k * J_STEP]
 export const JOURNEY_NODES = journey.map((_, k) => journeyNode(k))
 
 export const SKILLS = [2.8, 0, -152]
