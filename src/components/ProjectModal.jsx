@@ -63,9 +63,11 @@ export default function ProjectModal() {
                 ))}
               </div>
               <div className="modal__cta">
-                <a className="btn btn--primary" href={p.source} target="_blank" rel="noopener noreferrer">
-                  <Icon name="github" /> View source
-                </a>
+                {p.source && (
+                  <a className="btn btn--primary" href={p.source} target="_blank" rel="noopener noreferrer">
+                    <Icon name="github" /> View source
+                  </a>
+                )}
                 {p.live && (
                   <a className="btn btn--ghost" href={p.live} target="_blank" rel="noopener noreferrer">
                     Visit site <Icon name="arrow" />

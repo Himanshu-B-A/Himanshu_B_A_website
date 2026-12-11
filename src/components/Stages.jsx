@@ -527,9 +527,11 @@ function Archive() {
               <button className="btn btn--primary" onClick={() => setUI({ modal: k })}>
                 Case file <Icon name="plus" />
               </button>
-              <a className="btn btn--ghost" href={p.source} target="_blank" rel="noopener noreferrer">
-                <Icon name="github" /> Source
-              </a>
+              {p.source && (
+                <a className="btn btn--ghost" href={p.source} target="_blank" rel="noopener noreferrer">
+                  <Icon name="github" /> Source
+                </a>
+              )}
               {p.live && (
                 <a className="btn btn--ghost" href={p.live} target="_blank" rel="noopener noreferrer">
                   Live <Icon name="arrow" />

@@ -23,7 +23,7 @@ export const stats = [
   { value: 3, suffix: '', label: 'Internships', sub: 'ISRO · Bluestock · RLogic' },
   { value: 3, suffix: '', label: 'Live ERP products', sub: 'running in production' },
   { value: 10, suffix: '', label: 'Projects shipped', sub: 'AI · Web · Blockchain' },
-  { value: 92, suffix: '%', label: 'CNN accuracy', sub: 'NISAR anomaly model' },
+  { value: 91, suffix: '%', label: 'CNN accuracy', sub: '+8% vs NASA benchmark' },
 ]
 
 export const journey = [
@@ -84,7 +84,7 @@ export const journey = [
     color: '#ff4d9d',
     points: [
       'Real-time satellite telemetry dashboard: anomaly triage 5 → 3 min (−40%)',
-      'CNN detecting eclipse-phase anomalies, 92% accuracy, <2% false positives',
+      'CNN anomaly detection: 91% accuracy, 8% higher than NASA’s benchmark, <2% false positives',
       'Processed and visualised 500+ MB of telemetry per day with Python',
     ],
   },
@@ -170,12 +170,22 @@ export const projects = [
     color: '#22d3a6',
   },
   {
+    title: 'CNN Anomaly Detection System',
+    category: 'AI / ML',
+    when: 'ISRO · 2025',
+    image: asset('projects/cnn-anomaly.jpg'),
+    summary: 'AI model built at ISRO that detects anomalies in large-scale satellite telemetry.',
+    points: ['91% detection accuracy', '8% higher accuracy than NASA’s benchmark', 'Trained on a large-scale telemetry dataset'],
+    tech: ['Python', 'CNN', 'Pandas', 'NumPy'],
+    color: '#fb7185',
+  },
+  {
     title: 'NISAR Telemetry Dashboard',
     category: 'AI / ML',
     when: 'ISRO · 2025',
     image: asset('projects/nisar.jpg'),
     summary: 'Real-time satellite telemetry dashboard with CNN-based anomaly detection.',
-    points: ['Anomaly triage time down 40%', 'CNN eclipse-phase anomaly detector, 92% accuracy'],
+    points: ['Anomaly triage time down 40%', 'CNN eclipse-phase anomaly detector, 91% accuracy'],
     tech: ['Python', 'TensorFlow', 'Pandas', 'Matplotlib'],
     source: 'https://github.com/Himanshu-B-A/HartDisease-Prediction-Using-CNN',
     color: '#ff4d9d',
