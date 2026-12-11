@@ -1,9 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// The site is served from https://himanshu-b-a.github.io/Profile_Website_Himanshu-B-A/
+// Root base for Vercel (and local preview). Override with VITE_BASE if needed.
 export default defineConfig({
-  base: '/Profile_Website_Himanshu-B-A/',
+  base: process.env.VITE_BASE || '/',
   plugins: [react()],
   build: {
     chunkSizeWarningLimit: 1600,

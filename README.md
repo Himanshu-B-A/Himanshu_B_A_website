@@ -3,8 +3,6 @@
 A scroll-driven 3D portfolio built like a film. Every scroll moves a camera along a spline through
 eight scenes, with letterbox bars, film grain, bloom and a running timecode.
 
-**Live:** https://himanshu-b-a.github.io/Profile_Website_Himanshu-B-A/
-
 | Chapter | Scene |
 | --- | --- |
 | 00 · Origin | Noise-displaced iridescent core you can poke, then a dive through a hexagon tunnel |
@@ -24,7 +22,7 @@ React 19 · Vite · three.js · @react-three/fiber · drei · postprocessing · 
 
 ```bash
 npm install
-npm run dev      # http://localhost:5173/Profile_Website_Himanshu-B-A/
+npm run dev      # http://localhost:5173/
 npm run build    # production build in dist/
 ```
 
@@ -34,8 +32,7 @@ Everything you read on the site lives in [`src/data.js`](src/data.js): profile, 
 skills, live products, projects and testimonials. Screenshots of the live products are in
 `public/screens/`, project images in `public/projects/`, and the résumé is `public/Himanshu_B_A_Resume.pdf`.
 
-## Deploying
+## Deploying (Vercel)
 
-Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to
-GitHub Pages. One-time setup: in the repository go to **Settings → Pages → Build and deployment**
-and set **Source** to **GitHub Actions**.
+Connect the GitHub repo `Himanshu-B-A/potfilo_website` in the Vercel dashboard (or run `npx vercel`).
+Framework preset is Vite; build command `npm run build`, output `dist`. Pushing to `main` redeploys automatically.
