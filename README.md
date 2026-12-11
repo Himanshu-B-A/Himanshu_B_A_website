@@ -1,66 +1,41 @@
-# Ultra Premium Python Developer Portfolio
+# Himanshu B A · Cinematic 3D Portfolio
 
-A visually stunning, fully responsive portfolio website for a fictional Python developer. This project showcases advanced animations, smooth transitions, and a 3D futuristic aesthetic using only HTML, CSS, and JavaScript.
+A scroll-driven 3D portfolio built like a film. Every scroll moves a camera along a spline through
+eight scenes, with letterbox bars, film grain, bloom and a running timecode.
 
-## Features
+**Live:** https://himanshu-b-a.github.io/Profile_Website_Himanshu-B-A/
 
-- **Responsive Design**: Fully responsive layout that works on all devices
-- **Advanced Animations**: Scroll-triggered animations, floating cards, and glowing hover effects
-- **3D Elements**: Rotating background and 3D developer avatar using Three.js
-- **Interactive UI**: Custom cursor, smooth scrolling, and interactive project gallery
-- **Modern Aesthetics**: Futuristic design with gradients, custom fonts, and sleek UI elements
+| Chapter | Scene |
+| --- | --- |
+| 00 · Origin | Noise-displaced iridescent core you can poke, then a dive through a hexagon tunnel |
+| 01 · The Mind | 3D neural network with signals racing along its synapses |
+| 02 · The Journey | Camera dollies along a glowing timeline of crystals, from SJM Polytechnic to ISRO |
+| 03 · The Arsenal | Drag-to-spin sphere of skills; hover a group to light it up |
+| 04 · Live in Production | MedicoERP, Dental Clinic OS and the JJMMC Microbiology portal on 3D screens over a reflective floor |
+| 05 · The Archive | Rotating carousel of projects with case-file modals |
+| 06 · Voices | Recommendations over a procedural planet, with a satellite |
+| 07 · The Next Scene | Black hole with an accretion disk, plus contact details |
 
-## Sections
+## Stack
 
-1. **Hero**: Eye-catching introduction with animated text and 3D elements
-2. **About**: Personal information with animated timeline and counters
-3. **Skills**: Interactive skill cards with 3D icons and pulse animations
-4. **Projects**: Filterable project gallery with detailed modal views
-5. **Testimonials**: Client testimonials with quote animations
-6. **Contact**: Contact form with floating label animations
+React 19 · Vite · three.js · @react-three/fiber · drei · postprocessing · Lenis · Framer Motion
 
-## Technologies Used
+## Run locally
 
-- **HTML5**: Semantic markup structure
-- **CSS3**: Advanced styling with animations, transitions, and responsive design
-- **JavaScript**: Interactive elements and animations
-- **Three.js**: 3D background and avatar rendering
-- **Font Awesome**: Icon library
-- **Google Fonts**: Custom typography
-
-## Getting Started
-
-To view the website, simply open the `index.html` file in a modern web browser.
-
-```
-open index.html
+```bash
+npm install
+npm run dev      # http://localhost:5173/Profile_Website_Himanshu-B-A/
+npm run build    # production build in dist/
 ```
 
-## Customization
+## Editing content
 
-You can easily customize this portfolio by:
+Everything you read on the site lives in [`src/data.js`](src/data.js): profile, stats, journey,
+skills, live products, projects and testimonials. Screenshots of the live products are in
+`public/screens/`, project images in `public/projects/`, and the résumé is `public/Himanshu_B_A_Resume.pdf`.
 
-1. Replacing placeholder images in the `/img` directory
-2. Updating project information in the HTML
-3. Modifying colors in the CSS variables (`:root` section in `style.css`)
-4. Adding your own 3D models to the Three.js scene
+## Deploying
 
-## Browser Support
-
-This portfolio is optimized for modern browsers that support CSS3 and ES6 JavaScript features:
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-
-## License
-
-This project is available for personal and commercial use.
-
-## Credits
-
-- Placeholder images created as SVG
-- Icons from Font Awesome
-- Fonts from Google Fonts
-- 3D rendering with Three.js
+Pushing to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to
+GitHub Pages. One-time setup: in the repository go to **Settings → Pages → Build and deployment**
+and set **Source** to **GitHub Actions**.
